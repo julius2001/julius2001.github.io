@@ -35,6 +35,9 @@ Concert with Solistkoret Ung (Norwegian Soloists Choir) with conductor Yuval Wei
 **28 - 30 August 2026 – Herning, Denmark**\\
 concerts with Nordic Opera Choir at Herning Opera Festival
 
+**27 September 2026, 7 PM – Gamle Aber Kirke, Oslo, Norway**\\
+Autumn Concert with Solistkoret Ung (Norwegian Soloists Choir) with conductor Nina T. Karlsen [Solistkoret Ung](https://solistkoret.no/konserter/hostkonsert-med-solistkoret-ung)
+
 **17 October 2026, 7 PM – Grønland Boulebar, Oslo, Norway**\\
 Operapub with Mezzo-Soprano Tea Ban and Tenor Jonathan Bjønseth [Opera til folket](https://operatilfolket.no/konserter/operapub-pa-gronland-boulebar-97/)
 
