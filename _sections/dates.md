@@ -41,9 +41,26 @@ Autumn Concert with Solistkoret Ung (Norwegian Soloists Choir) with conductor Ni
 **17 October 2026, 7 PM – Grønland Boulebar, Oslo, Norway**\\
 Operapub with Mezzo-Soprano Tea Ban and Tenor Jonathan Bjønseth [Opera til folket](https://operatilfolket.no/konserter/operapub-pa-gronland-boulebar-97/)
 
+**25 October 2026, 6 PM – Bryn kirke, Oslo, Norway**\\
+Brahms cycle 'Die schöne Magelone' with tenor Patrick Parker [Bryn kirke](https://www.bryn-menighet.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=4a910e11-e038-43cb-b982-aa8ee79a945b&OccurenceId=4a910e11-e038-43cb-b982-aa8ee79a945b)
 
 **29 - 31 October 2026 – Reykjavik, Iceland**\\
 concerts with Nordic Opera Choir at Reykjavik Opera Days
+
+**05 November 2026, 6 PM – Levinsalen, NMH, Oslo, Norway**\\
+Chamber music concert with songs by Marcus Paus [Kammermusikkuke](https://nmh.no/arrangementer/kammermusikkveka-kammersamtid-2)
+
+**21 November 2026, 4 PM – Operalåven Hallingdal, Ål, Norway**\\
+Operakonsert at Hallingdal [Operlåven](https://aal.kulturhus.no/unge-talent-fra-norges-musikkhogskule-b7s2tpk)
+
+**02 December 2026, 8 PM – DNB Arena, Stavanger, Norway**\\
+Christmas concert with Lise Davidsen and Solistkoret Ung [DNB Arena](https://www.dnbarena.no/julestemning-med-lise-davidsen/)
+
+**05 December 2026, 7:30 PM Oslo Spektrum, Oslo, Norway**\\
+Christmas concert with Lise Davidsen and Solistkoret Ung [Oslo Spektrum](https://oslospektrum.no/arrangementer/julestemning-med-lise-davidsen/)
+
+
+
 
 <details markdown="block">
 <summary markdown="block">
