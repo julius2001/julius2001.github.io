@@ -34,4 +34,4 @@ After graduating from his master studies in piano, he started a study in opera a
 Here he got to sing the roles Nardo (La Finta giardiniera), Rodolfo (La Sonnambula) as well as Capellio (I capuleti e i Montecchi). He is already 
 a sought-after musician performing at e.g. **'Festspillene i Bergen', 'Hardanger Musikkfest', 'Oslo Kammermusikkfestival'** and Edvard Grieg museum as 'Pianist of the Week'.
 In September 2025, as a Lied-Duo together with mezzo-soprano Julika Hing, he stood in the Final of the **International Vocal Competition** in Den Bosch, Netherlands, in the category 'Theatre in Song'.
-For the season 2026, Julius will be part of the **'Nordic Opera Choir'** with concerts all over Scandinavia.
+For the season 2026, Julius will be part of the **'Nordic Opera Choir'** with concerts all over Scandinavia as well as the youth programme of the **Norwegian Soloists Choir"**. From 2027 he will also be part of producitons with the **"Norwegian National Opera Chorus"**.
