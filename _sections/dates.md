@@ -59,6 +59,21 @@ Christmas concert with Lise Davidsen and Solistkoret Ung [DNB Arena](https://www
 **05 December 2026, 7:30 PM Oslo Spektrum, Oslo, Norway**\\
 Christmas concert with Lise Davidsen and Solistkoret Ung [Oslo Spektrum](https://oslospektrum.no/arrangementer/julestemning-med-lise-davidsen/)
 
+**26 December - 30 December 2026 – Venabu Fjellhotell, Norway**\\
+Evening concerts at Venabu Fjellhotell
+
+**10 January 2027 – Copenhagen, Denmark**\\
+Beethoven 9 with Nordic Opera Choir and Danmarks Underholdningsorkester at DKDM Concertsal
+[Concert info](https://underholdningsorkester.dk/beethoven-2/)
+
+**07 February 2027, 3 PM & 6 PM – Lindemansalen, NMH, Oslo, Norway**\\
+Operaproject performance with the singing department from NMH
+
+**5 March 2027, 7 PM – Oslo Domkirke, Oslo, Norway**\\
+Opening Concert of Oslo International Church Music with Beethoven "Missa Solemnis" with Norwegian Soloists Choir, Le cercle de l’harmonie, and conductor Jérémie Rhorer [Kirkemusikkfestivalen.](https://www.kirkemusikkfestivalen.no/arrangementer-2027/lecercledelharmonie)
+
+**27 - 28 August 2027 – Konsethuset, Oslo, Norway**\\
+Schönberg Gurre-Lieder with the Norwegian Opera Chorus and Oslo Philharmonic
 
 
 
