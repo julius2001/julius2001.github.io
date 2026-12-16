@@ -8,45 +8,6 @@ order: 2
 ### {%t dates.upcoming %}
 
 
-**30 January - 01 February 2026 – Norwegian Opera & Ballet, Oslo, Norway**\\
-Bass in the Opera Choir of Rameau's 'Les Indes Galantes' [Les Indes Galantes](https://khio.no/en/events/2250)
-
-**17 March 2026, 6:30 PM – Universitetets Aula, Oslo, Norway**\\
-Chamber choir concert at 'Fagerborgfestspillene'
-
-**21 & 22 May 2026, 6 PM – National Academy of the Arts, Oslo, Norway**\\
-Rodolfo in Bellini's 'La Sonnambula' and Capellio in Bellini's 'I Capuleti e i Montecchi' [AVGANG 2026](https://khio.no/events/2368)
-
-**13 June 2026, 3 PM – Gamle Raadhus Scene, Oslo, Norway**\\
-KHiO Summer Concert [Ekstra Lørdagsopera](https://operatilfolket.no/konserter/ekstra-lordagsopera-5/)
-
-**20 June 2026, 3 PM – Gamle Raadhus Scene, Oslo, Norway**\\
-Lied-Concert with Tea Ban in cooperation with Oslo Pride [Ekstra Lørdagsopera](https://operatilfolket.no/konserter/ekstra-lordagsopera-der-hjertet-taler-fritt/)
-
-**30 July - 2 August 2026 – Venabu Fjellhotell, Norway**\\
-Evening concerts at Venabu Fjellhotell
-
-**3 - 7 August 2026 – Trollhättan, Sweden**\\
-concerts with Nordic Opera Choir at Nordic Song Festival
-
-**22 August 2026, 7 PM – Margaretakyrkan, Oslo, Norway**\\
-Concert with Solistkoret Ung (Norwegian Soloists Choir) with conductor Yuval Weinberg [Solistkoret Ung](https://solistkoret.no/konserter/solistkoret-ung-og-dirigent-yuval-weinberg/)
-
-**28 - 30 August 2026 – Herning, Denmark**\\
-concerts with Nordic Opera Choir at Herning Opera Festival
-
-**27 September 2026, 7 PM – Gamle Aker Kirke, Oslo, Norway**\\
-Autumn Concert with Solistkoret Ung (Norwegian Soloists Choir) with conductor Nina T. Karlsen [Solistkoret Ung](https://solistkoret.no/konserter/hostkonsert-med-solistkoret-ung)
-
-**17 October 2026, 7 PM – Grønland Boulebar, Oslo, Norway**\\
-Operapub with Mezzo-Soprano Tea Ban and Tenor Jonathan Bjønseth [Opera til folket](https://operatilfolket.no/konserter/operapub-pa-gronland-boulebar-97/)
-
-**25 October 2026, 6 PM – Bryn kirke, Oslo, Norway**\\
-Brahms cycle 'Die schöne Magelone' with tenor Patrick Parker [Bryn kirke](https://www.bryn-menighet.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=4a910e11-e038-43cb-b982-aa8ee79a945b&OccurenceId=4a910e11-e038-43cb-b982-aa8ee79a945b)
-
-**29 - 31 October 2026 – Reykjavik, Iceland**\\
-concerts with Nordic Opera Choir at Reykjavik Opera Days
-
 **05 November 2026, 6 PM – Levinsalen, NMH, Oslo, Norway**\\
 Chamber music concert with songs by Marcus Paus [Kammermusikkuke](https://nmh.no/arrangementer/kammermusikkveka-kammersamtid-2)
 
@@ -84,6 +45,45 @@ Schönberg Gurre-Lieder with the Norwegian Opera Chorus and Oslo Philharmonic
 
 <div class="details-content" markdown="block">
 <div class="details-content-inner" markdown="block">
+
+**29 - 31 October 2026 – Reykjavik, Iceland**\\
+concerts with Nordic Opera Choir at Reykjavik Opera Days
+
+**25 October 2026, 6 PM – Bryn kirke, Oslo, Norway**\\
+Brahms cycle 'Die schöne Magelone' with tenor Patrick Parker [Bryn kirke](https://www.bryn-menighet.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=4a910e11-e038-43cb-b982-aa8ee79a945b&OccurenceId=4a910e11-e038-43cb-b982-aa8ee79a945b)
+
+**17 October 2026, 7 PM – Grønland Boulebar, Oslo, Norway**\\
+Operapub with Mezzo-Soprano Tea Ban and Tenor Jonathan Bjønseth [Opera til folket](https://operatilfolket.no/konserter/operapub-pa-gronland-boulebar-97/)
+
+**27 September 2026, 7 PM – Gamle Aker Kirke, Oslo, Norway**\\
+Autumn Concert with Solistkoret Ung (Norwegian Soloists Choir) with conductor Nina T. Karlsen [Solistkoret Ung](https://solistkoret.no/konserter/hostkonsert-med-solistkoret-ung)
+
+**28 - 30 August 2026 – Herning, Denmark**\\
+concerts with Nordic Opera Choir at Herning Opera Festival
+
+**22 August 2026, 7 PM – Margaretakyrkan, Oslo, Norway**\\
+Concert with Solistkoret Ung (Norwegian Soloists Choir) with conductor Yuval Weinberg [Solistkoret Ung](https://solistkoret.no/konserter/solistkoret-ung-og-dirigent-yuval-weinberg/)
+
+**3 - 7 August 2026 – Trollhättan, Sweden**\\
+concerts with Nordic Opera Choir at Nordic Song Festival
+
+**30 July - 2 August 2026 – Venabu Fjellhotell, Norway**\\
+Evening concerts at Venabu Fjellhotell
+
+**20 June 2026, 3 PM – Gamle Raadhus Scene, Oslo, Norway**\\
+Lied-Concert with Tea Ban in cooperation with Oslo Pride [Ekstra Lørdagsopera](https://operatilfolket.no/konserter/ekstra-lordagsopera-der-hjertet-taler-fritt/)
+
+**13 June 2026, 3 PM – Gamle Raadhus Scene, Oslo, Norway**\\
+KHiO Summer Concert [Ekstra Lørdagsopera](https://operatilfolket.no/konserter/ekstra-lordagsopera-5/)
+
+**21 & 22 May 2026, 6 PM – National Academy of the Arts, Oslo, Norway**\\
+Rodolfo in Bellini's 'La Sonnambula' and Capellio in Bellini's 'I Capuleti e i Montecchi' [AVGANG 2026](https://khio.no/events/2368)
+
+**17 March 2026, 6:30 PM – Universitetets Aula, Oslo, Norway**\\
+Chamber choir concert at 'Fagerborgfestspillene'
+
+**30 January - 01 February 2026 – Norwegian Opera & Ballet, Oslo, Norway**\\
+Bass in the Opera Choir of Rameau's 'Les Indes Galantes' [Les Indes Galantes](https://khio.no/en/events/2250)
 
 **21 December 2025, 6 PM – Domschule, Schleswig, Germany**\\
 Solo Recital
