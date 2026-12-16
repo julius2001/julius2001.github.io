@@ -31,7 +31,7 @@ Beethoven 9 with Nordic Opera Choir and Danmarks Underholdningsorkester at DKDM 
 Operaproject performance with the singing department from NMH
 
 **5 March 2027, 7 PM – Oslo Domkirke, Oslo, Norway**\\
-Opening Concert of Oslo International Church Music with Beethoven "Missa Solemnis" with Norwegian Soloists Choir, Le cercle de l’harmonie, and conductor Jérémie Rhorer [Kirkemusikkfestivalen.](https://www.kirkemusikkfestivalen.no/arrangementer-2027/lecercledelharmonie)
+Opening Concert of Oslo International Church Music Festival with Beethoven "Missa Solemnis" with Norwegian Soloists Choir, Le cercle de l’harmonie, and conductor Jérémie Rhorer [Kirkemusikkfestivalen.](https://www.kirkemusikkfestivalen.no/arrangementer-2027/lecercledelharmonie)
 
 **27 - 28 August 2027 – Konsethuset, Oslo, Norway**\\
 Schönberg Gurre-Lieder with the Norwegian Opera Chorus and Oslo Philharmonic
