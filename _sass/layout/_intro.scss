@@ -14,13 +14,13 @@
 
 		&.fullscreen {
 			height: 100vh;
-			height: 100dvh;
+			height: 100svh;
 			min-height: 0;
 			@include vendor('justify-content', 'flex-end');
 
 			@include breakpoint('<=large') {
 				height: calc(100vh - 2.5em);
-				height: calc(100dvh - 2.5em);
+				height: calc(100svh - 2.5em);
 			}
 		}
 
