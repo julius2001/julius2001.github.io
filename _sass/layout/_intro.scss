@@ -12,6 +12,18 @@
 		background-repeat: no-repeat;
 		background-size: cover;
 
+		&.fullscreen {
+			height: 100vh;
+			height: 100dvh;
+			min-height: 0;
+			@include vendor('justify-content', 'flex-end');
+
+			@include breakpoint('<=large') {
+				height: calc(100vh - 2.5em);
+				height: calc(100dvh - 2.5em);
+			}
+		}
+
 		h1 {
 			text-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
 		}
