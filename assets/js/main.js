@@ -140,7 +140,10 @@
 					if (target) {
 						var offset = ($sidebar && $sidebar.length) ? $sidebar.height() : 0;
 						var top = target.getBoundingClientRect().top + window.scrollY - offset;
-						window.scrollTo({ top: top, behavior: 'smooth' });
+						if (window.CSS && window.CSS.supports && window.CSS.supports('scroll-behavior', 'smooth'))
+							window.scrollTo({ top: top, behavior: 'smooth' });
+						else
+							window.scrollTo(0, top);
 					} else {
 						window.location.hash = href;
 					}
