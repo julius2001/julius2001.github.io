@@ -6,8 +6,7 @@
 
 (function($) {
 
-	var	$window = $(window),
-		$body = $('body'),
+	var	$body = $('body'),
 		$sidebar = $('#sidebar'),
 		$sidebar_a = $();
 
@@ -117,39 +116,6 @@
 
 				});
 
-		}
-
-	// Scrolly (native): bind a direct click handler instead of the
-	// jQuery scrolly plugin. Safari on iPad sometimes fails to dispatch
-	// delegated plugin-bound clicks on touch, leaving the nav unresponsive.
-	// A native listener with a fragment fallback makes it reliable.
-		if ($sidebar_a.length > 0) {
-			$sidebar_a.each(function() {
-				this.addEventListener('click', function(event) {
-					event.preventDefault();
-					var href = this.getAttribute('href'),
-						target = null;
-
-					try {
-						target = document.querySelector(href);
-					}
-					catch (e) {
-						// Invalid selectors use the hash-navigation fallback below.
-					}
-
-					if (target) {
-						var sidebarBounds = $sidebar.length ? $sidebar[0].getBoundingClientRect() : null,
-							offset = sidebarBounds && sidebarBounds.width >= window.innerWidth ? sidebarBounds.height : 0;
-						var top = target.getBoundingClientRect().top + window.scrollY - offset;
-						if (window.CSS && window.CSS.supports && window.CSS.supports('scroll-behavior', 'smooth'))
-							window.scrollTo({ top: top, behavior: 'smooth' });
-						else
-							window.scrollTo(0, top);
-					} else {
-						window.location.hash = href;
-					}
-				});
-			});
 		}
 
 	// Spotlights.

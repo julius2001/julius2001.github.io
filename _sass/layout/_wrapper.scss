@@ -13,6 +13,10 @@
 			@include breakpoint('<=large') {
 				margin-left: 0;
 				padding-top: _size(sidebar-height);
+
+				> .wrapper {
+					scroll-margin-top: _size(sidebar-height);
+				}
 			}
 
 			/*@include breakpoint('<=small') {
